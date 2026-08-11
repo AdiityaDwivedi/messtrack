@@ -4,7 +4,7 @@ A full-stack hostel mess management system for managing daily menus, announcemen
 
 ## Live Demo
 
-https://messtrack-three.vercel.app/login
+[https://messtrack-three.vercel.app/login](https://messtrack-three.vercel.app/)
 
 > **Note:** The backend is hosted on Render and may take 1–2 minutes to wake up after a period of inactivity. If the website initially appears unresponsive, wait a moment and refresh the page.
 
