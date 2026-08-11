@@ -1,153 +1,92 @@
-# MessTrack Backend
+# MessTrack
 
-## Overview
+A full-stack hostel mess management system for managing daily menus, announcements, polls, and student voting.
 
-MessTrack is a hostel mess management system built using Spring Boot. It helps students stay informed about daily menus, announcements, and polls while allowing hostel administrators to manage hostel-related information efficiently.
+## Live Demo
+
+[Open MessTrack](YOUR_DOMAIN_HERE)
+
+> **Note:** The backend is hosted on Render and may take 1–2 minutes to wake up after a period of inactivity. If the website initially appears unresponsive, wait a moment and refresh the page.
 
 ## Features
 
 ### Authentication & Authorization
-
-* User Registration
-* User Login
-* JWT Authentication
-* BCrypt Password Encryption
-* Role-Based Access Control
-
-### Roles
-
-* STUDENT
-* HOSTEL_ADMIN
-* SUPER_ADMIN
+- JWT-based authentication
+- BCrypt password hashing
+- Role-based access control
+- Student, Hostel Admin, and Super Admin roles
+- Protected API endpoints
 
 ### Menu Management
+- Create, update, view, and delete hostel menus
+- Separate meals for breakfast, lunch, snacks, and dinner
+- Menus organized by college, hostel, and day
+- Today's and tomorrow's menu
 
-* Create Menu
-* View Menu
-* Update Menu
-* Delete Menu
+### Announcements
+- Create and manage hostel announcements
+- View announcements for users
+- Admin-protected management operations
 
-### Announcement Management
-
-* Create Announcements
-* View Announcements
-* Update Announcements
-* Delete Announcements
-
-### Poll System
-
-* Create Polls
-* View Polls
-* View Active Polls
-* View Poll Results
-* Delete Polls
-
-### Voting System
-
-* One User = One Vote
-* Poll Expiry Validation
-* Vote Tracking
-
-### Admin Features
-
-* Promote STUDENT to HOSTEL_ADMIN
-* Secure Role-Based Endpoints
-
----
+### Polls & Voting
+- Create polls for hostel residents
+- Vote on active polls
+- One vote per user
+- Poll expiry validation
+- View poll results
 
 ## Tech Stack
 
-* Java
-* Spring Boot
-* Spring Security
-* JWT
-* PostgreSQL
-* Maven
-* Hibernate / JPA
+### Frontend
+- React
+- Vite
+- React Router
+- Axios
+- Plain CSS
 
----
+### Backend
+- Java
+- Spring Boot
+- Spring Security
+- JWT
+- BCrypt
+- JPA / Hibernate
+- Maven
+
+### Database
+- PostgreSQL
+
+### Tools
+- Git
+- GitHub
+- Postman
+
+## User Roles
+
+| Role | Capabilities |
+|------|--------------|
+| Student | View menus, announcements, polls and vote |
+| Hostel Admin | Manage menus, announcements and polls |
+| Super Admin | Manage users and promote students to Hostel Admin |
 
 ## Project Structure
 
 ```text
-controller/
-service/
-repository/
-entity/
-dto/
-config/
-exception/
-```
-
----
-
-## API Highlights
-
-### Authentication
-
-```http
-POST /register
-POST /login
-```
-
-### Menu
-
-```http
-GET    /menu
-POST   /menu
-PUT    /menu/{id}
-DELETE /menu/{id}
-```
-
-### Announcements
-
-```http
-GET    /announcement
-POST   /announcement
-PUT    /announcement/{id}
-DELETE /announcement/{id}
-```
-
-### Polls
-
-```http
-GET    /poll
-POST   /poll
-POST   /poll/{pollId}/vote
-GET    /poll/results/{pollId}
-GET    /poll/active/{college}/{hostel}
-DELETE /poll/{id}
-```
-
-### Admin
-
-```http
-PUT /admin/promote/{email}
-```
-
----
-
-## Security
-
-Protected endpoints require a valid JWT token in the Authorization header:
-
-```http
-Authorization: Bearer <token>
-```
-
----
-
-## Future Improvements
-
-* React Frontend
-* Deployment
-* Swagger Documentation
-* Docker Support
-
----
-
-## Author
-
-Aditya Dwivedi
-B.Tech CSE (IoT)
-Bakhtiyarpur College of Engineering
+messtrack/
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── context/
+│   │   └── layouts/
+│   └── package.json
+│
+├── src/
+│   └── main/
+│       ├── java/
+│       │   └── ...
+│       └── resources/
+│
+├── pom.xml
+└── README.md
