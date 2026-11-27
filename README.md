@@ -4,7 +4,7 @@ A full-stack hostel mess management platform for daily menus, announcements, and
 
 ##Demo Access
 
-- **Live Demo:** [https://messtrack-three.vercel.app/login](https://messtrack-three.vercel.app/login)
+- **Live Demo:** [https://messtrack-three.vercel.app/login](https://messtrack-three.vercel.app/)
 - **Username / Email:** `admin`
 - **Password:** `admin`
 - **Role:** `SUPER_ADMIN` (full access to menus, announcements, polls, and user promotion)
