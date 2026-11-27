@@ -60,14 +60,14 @@ function Login() {
 
         <form onSubmit={handleLogin}>
 
-          <label>Email</label>
+          <label>Email or Username</label>
 
           <div className="input-group">
             <FaEnvelope className="input-icon" />
 
             <input
-              type="email"
-              placeholder="Enter your email"
+              type="text"
+              placeholder="Enter your email or username"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
             />

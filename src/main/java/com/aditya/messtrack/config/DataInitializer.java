@@ -46,7 +46,18 @@ public class DataInitializer implements CommandLineRunner {
 
         colleges.forEach(this::addCollege);
 
-        createSuperAdmin();
+        createDefaultAdmin(
+                "System Administrator",
+                "admin@messtrack.com",
+                "Admin@123",
+                Role.SUPER_ADMIN
+        );
+        createDefaultAdmin(
+                "Admin",
+                "admin",
+                "admin",
+                Role.SUPER_ADMIN
+        );
     }
 
     private void addCollege(String collegeName) {
@@ -72,9 +83,9 @@ public class DataInitializer implements CommandLineRunner {
         System.out.println("Added college: " + collegeName);
     }
 
-    private void createSuperAdmin() {
+    private void createDefaultAdmin(String name, String email, String rawPassword, Role role) {
 
-        if (userRepository.existsByEmail("admin@messtrack.com")) {
+        if (userRepository.existsByEmail(email)) {
             return;
         }
 
@@ -89,15 +100,15 @@ public class DataInitializer implements CommandLineRunner {
                 .orElseThrow();
 
         User admin = new User();
-        admin.setName("System Administrator");
-        admin.setEmail("admin@messtrack.com");
-        admin.setPassword(passwordEncoder.encode("Admin@123"));
-        admin.setRole(Role.SUPER_ADMIN);
+        admin.setName(name);
+        admin.setEmail(email);
+        admin.setPassword(passwordEncoder.encode(rawPassword));
+        admin.setRole(role);
         admin.setCollege(college);
         admin.setHostel(hostel);
 
         userRepository.save(admin);
 
-        System.out.println("Default SUPER_ADMIN created.");
+        System.out.println("Default " + role + " created: " + email);
     }
 }
