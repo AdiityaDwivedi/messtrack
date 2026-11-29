@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { login } from "../services/authService";
 import "../styles/Login.css";
 import { useAuth } from "../context/AuthContext";
+import DemoVideoBanner from "../components/DemoVideoBanner";
 
 import {
   FaEnvelope,
@@ -42,6 +43,8 @@ function Login() {
       <div className="background-circle circle-1"></div>
       <div className="background-circle circle-2"></div>
       <div className="background-circle circle-3"></div>
+
+      <DemoVideoBanner />
 
       <div className="login-card">
 

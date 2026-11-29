@@ -3,6 +3,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { register } from "../services/authService";
 import "../styles/Register.css";
 import { getColleges, getHostels } from "../services/referenceService";
+import DemoVideoBanner from "../components/DemoVideoBanner";
 
 import {
   FaUser,
@@ -87,6 +88,8 @@ function Register() {
       <div className="background-circle circle-1"></div>
       <div className="background-circle circle-2"></div>
       <div className="background-circle circle-3"></div>
+
+      <DemoVideoBanner />
 
       <div className="register-card">
 

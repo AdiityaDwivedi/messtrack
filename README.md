@@ -1,35 +1,41 @@
-# MessTrack
+# MessTrack — Hostel Mess Management Platform
+
+![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.0.6-brightgreen?logo=springboot)
+![Spring Security](https://img.shields.io/badge/Spring%20Security-JWT-blue?logo=springsecurity)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-316192?logo=postgresql)
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)
+![Vite](https://img.shields.io/badge/Vite-8-646CFF?logo=vite)
+![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?logo=docker)
 
 A full-stack hostel mess management platform for daily menus, announcements, and student meal polls with role-based access control.
 
-##Demo Access
+> 📺 **Watch the 1-Minute Project Demo Walkthrough:**
+>
+> [![MessTrack 1-Minute Project Demo](docs/demo-thumbnail.jpg)](https://youtu.be/ddz_IX-qbtE)
+>
+> *Click the thumbnail above or [watch the demo on YouTube](https://youtu.be/ddz_IX-qbtE) (1-Min Walkthrough).*
+
+## Demo Access
 
 - **Live Demo:** [https://messtrack-three.vercel.app/login](https://messtrack-three.vercel.app/login)
 - **Username / Email:** `admin`
 - **Password:** `admin`
 - **Role:** `SUPER_ADMIN` (full access to menus, announcements, polls, and user promotion)
 
-> **Time to Wake Up:** The backend is hosted on Render's free tier and takes **1–2 minutes** to wake up after inactivity. If login initially hangs, wait a moment and retry.
+> **Time to Wake Up:** The backend is hosted on Render's free tier and takes **1–2 minutes** to wake up after inactivity. If the app takes a moment to respond or you're short on time, click the demo thumbnail above to watch the walkthrough.
 
 ---
 
 ## Table of Contents
 
-- [Recruiter / Demo Access](#recruiter--demo-access)
-- [Demo Video](#demo-video)
+- [Demo Access](#demo-access)
 - [Architecture](#architecture)
 - [Tech Stack](#tech-stack)
 - [Functionalities](#functionalities)
 - [How Components Work & Reduce Time](#how-components-work--reduce-time)
 - [`.env` File for Keys](#env-file-for-keys)
 - [Local Clean Installation](#local-clean-installation)
-
----
-
-## Demo Video
-
-- **Walkthrough Video:** _Coming soon (placeholder)_
-- **Sample Clip Download:** _To be added later_
 
 ---
 

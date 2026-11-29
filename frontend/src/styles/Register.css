@@ -51,6 +51,13 @@
 
 @media (max-width: 768px) {
 
+  .register-container {
+    flex-direction: column;
+    justify-content: flex-start;
+    padding: 16px 0 28px;
+    gap: 16px;
+  }
+
   .register-card {
     width: 92%;
     padding: 28px;
